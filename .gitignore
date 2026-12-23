@@ -1,0 +1,16 @@
+# Ambiente virtuale e file generati da Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Registro delle sessioni del prototipo (si ricrea a ogni avvio)
+prototipo/dati/registro.jsonl
+
+# File vuoto rimasto da una prova: il database vero è azienda/dati/azienda.db
+azienda/azienda.db
+
+# Editor e sistema
+.vscode/
+Thumbs.db
+desktop.ini

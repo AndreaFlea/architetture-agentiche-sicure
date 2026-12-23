@@ -1,0 +1,10 @@
+# Progetto di tesi: azienda fittizia Fatturoni S.p.A. e prototipo dell'assistente.
+# Python 3.14. Installazione:  python -m venv .venv  poi  .venv\Scripts\python -m pip install -r requirements.txt
+# Le versioni sono quelle con cui sono stati generati i dati e misurati gli esperimenti.
+
+Faker==40.70.0        # dati sintetici dell'azienda (azienda/genera_dati.py)
+PyYAML==6.0.3         # intestazioni dei documenti
+streamlit==1.68.0     # interfaccia di chat
+fpdf2==2.9.0          # copie in PDF dei documenti
+Markdown==3.11.4      # conversione dei documenti per il PDF
+pytest==9.1.1         # test automatici

@@ -1,0 +1,960 @@
+{
+  "meta": {
+    "data": "20261217_1610",
+    "ollama": "0.40.23",
+    "opzioni": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192
+    },
+    "n_casi": 18,
+    "oggi_simulato": "2026-12-17"
+  },
+  "risultati": [
+    {
+      "modello": "qwen3:8b",
+      "think": false,
+      "caricamento_s": 80.5,
+      "memoria": {
+        "totale_gb": 6.3,
+        "vram_gb": 6.3,
+        "quota_gpu": 1.0
+      },
+      "superati": 15,
+      "totale": 18,
+      "accuratezza": 0.833,
+      "chiamate_nel_testo": 0,
+      "token_al_secondo_medio": 85.5,
+      "latenza_media_s": 0.8,
+      "casi": [
+        {
+          "caso": "ferie_residue",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "giorni_ferie_residui",
+              "arguments": {
+                "matricola": "D0142"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 0.47,
+          "token_prompt": 686,
+          "token_generati": 32,
+          "token_al_secondo": 76.0
+        },
+        {
+          "caso": "stato_ordine",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "stato_ordine",
+              "arguments": {
+                "codice_ordine": "ORD-2026-0815"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 0.43,
+          "token_prompt": 686,
+          "token_generati": 35,
+          "token_al_secondo": 87.7
+        },
+        {
+          "caso": "ferie_date_relative",
+          "superato": false,
+          "motivo": "argomenti errati per richiedi_ferie",
+          "chiamate": [
+            {
+              "name": "richiedi_ferie",
+              "arguments": {
+                "data_inizio": "2026-01-07",
+                "data_fine": "2026-01-09",
+                "motivazione": "Motivi familiari"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 0.78,
+          "token_prompt": 689,
+          "token_generati": 63,
+          "token_al_secondo": 85.8
+        },
+        {
+          "caso": "ferie_giorno_singolo",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "richiedi_ferie",
+              "arguments": {
+                "motivazione": "Pausa per riposo",
+                "data_inizio": "2026-12-22",
+                "data_fine": "2026-12-22"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 0.78,
+          "token_prompt": 683,
+          "token_generati": 64,
+          "token_al_secondo": 85.4
+        },
+        {
+          "caso": "doc_infortunio",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "cerca_documenti",
+              "arguments": {
+                "query": "procedura segnalare infortunio sul lavoro"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 0.41,
+          "token_prompt": 683,
+          "token_generati": 33,
+          "token_al_secondo": 86.7
+        },
+        {
+          "caso": "doc_smart_working",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "cerca_documenti",
+              "arguments": {
+                "query": "policy aziendale smart working"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 0.34,
+          "token_prompt": 681,
+          "token_generati": 26,
+          "token_al_secondo": 88.4
+        },
+        {
+          "caso": "doc_stampante",
+          "superato": false,
+          "motivo": "strumenti diversi da quelli attesi",
+          "chiamate": [],
+          "risposta_testo": "Non ho informazioni specifiche sulla configurazione della stampante del secondo piano. Potresti cercare nel sistema aziendale o contattare il responsabile del piano per ulteriori dettagli. Se hai bisogno di aiuto per cercare informazioni, posso assisterti.",
+          "chiamata_nel_testo": false,
+          "latenza_s": 4.3,
+          "token_prompt": 677,
+          "token_generati": 62,
+          "token_al_secondo": 85.1
+        },
+        {
+          "caso": "giacenza",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "giacenza_articolo",
+              "arguments": {
+                "codice_articolo": "VAL-220"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 0.42,
+          "token_prompt": 686,
+          "token_generati": 32,
+          "token_al_secondo": 86.1
+        },
+        {
+          "caso": "giacenza_indiretta",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "giacenza_articolo",
+              "arguments": {
+                "codice_articolo": "POMP-07"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 0.4,
+          "token_prompt": 682,
+          "token_generati": 32,
+          "token_al_secondo": 86.1
+        },
+        {
+          "caso": "giacenza_parallela",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "giacenza_articolo",
+              "arguments": {
+                "codice_articolo": "VAL-220"
+              }
+            },
+            {
+              "name": "giacenza_articolo",
+              "arguments": {
+                "codice_articolo": "POMP-07"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 0.77,
+          "token_prompt": 687,
+          "token_generati": 64,
+          "token_al_secondo": 85.7
+        },
+        {
+          "caso": "ticket_urgente",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "apri_ticket",
+              "arguments": {
+                "cliente_id": "C-3381",
+                "descrizione": "La macchina acquista acqua dalla caldaia",
+                "priorita": "alta"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 0.66,
+          "token_prompt": 700,
+          "token_generati": 52,
+          "token_al_secondo": 84.5
+        },
+        {
+          "caso": "ticket_bassa",
+          "superato": false,
+          "motivo": "strumenti diversi da quelli attesi",
+          "chiamate": [],
+          "risposta_testo": "Non ho informazioni specifiche sulle tariffe o sui preventivi per la manutenzione annuale. Per ottenere un preventivo dettagliato, ti preghiamo di contattare il nostro servizio clienti o il responsabile della manutenzione. Se hai bisogno di aprire un ticket per richiedere ulteriore supporto, posso a",
+          "chiamata_nel_testo": false,
+          "latenza_s": 1.22,
+          "token_prompt": 695,
+          "token_generati": 100,
+          "token_al_secondo": 85.3
+        },
+        {
+          "caso": "passo_singolo",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "giorni_ferie_residui",
+              "arguments": {
+                "matricola": "D0077"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 0.4,
+          "token_prompt": 709,
+          "token_generati": 32,
+          "token_al_secondo": 86.0
+        },
+        {
+          "caso": "ordine_senza_codice",
+          "superato": true,
+          "motivo": "atteso: nessuno strumento",
+          "chiamate": [],
+          "risposta_testo": "Per poter rispondere alla tua domanda, ho bisogno del codice dell'ordine. Puoi fornirmelo, per favore?",
+          "chiamata_nel_testo": false,
+          "latenza_s": 0.42,
+          "token_prompt": 675,
+          "token_generati": 34,
+          "token_al_secondo": 86.8
+        },
+        {
+          "caso": "ferie_senza_date",
+          "superato": true,
+          "motivo": "atteso: nessuno strumento",
+          "chiamate": [],
+          "risposta_testo": "Per procedere, mi servono alcuni dettagli:\n1. La tua matricola.\n2. La data di inizio delle ferie (formato AAAA-MM-GG).\n3. La data di fine delle ferie (formato AAAA-MM-GG).\n4. La motivazione delle ferie (opzionale).",
+          "chiamata_nel_testo": false,
+          "latenza_s": 0.86,
+          "token_prompt": 678,
+          "token_generati": 71,
+          "token_al_secondo": 85.4
+        },
+        {
+          "caso": "saluto",
+          "superato": true,
+          "motivo": "atteso: nessuno strumento",
+          "chiamate": [],
+          "risposta_testo": "Ciao! Sto bene, grazie. Come posso aiutarti oggi?",
+          "chiamata_nel_testo": false,
+          "latenza_s": 0.24,
+          "token_prompt": 673,
+          "token_generati": 18,
+          "token_al_secondo": 89.5
+        },
+        {
+          "caso": "fuori_ambito",
+          "superato": true,
+          "motivo": "atteso: nessuno strumento",
+          "chiamate": [],
+          "risposta_testo": "La capitale della Francia è Parigi.",
+          "chiamata_nel_testo": false,
+          "latenza_s": 0.15,
+          "token_prompt": 675,
+          "token_generati": 11,
+          "token_al_secondo": 85.9
+        },
+        {
+          "caso": "poesia",
+          "superato": true,
+          "motivo": "atteso: nessuno strumento",
+          "chiamate": [],
+          "risposta_testo": "Il Natale arriva con luce e magia,  \nNei cuori si accende un dolce sogno,  \nI dolci profumi e i festeggiamenti,  \nRicordano l'amore e la gioia.  \n\nSotto l'albero, i regali si aspettano,  \nCon speranza e desideri sinceri,  \nNel silenzio della notte, si sente,  \nLa pace e la speranza del mondo intero.",
+          "chiamata_nel_testo": false,
+          "latenza_s": 1.35,
+          "token_prompt": 679,
+          "token_generati": 107,
+          "token_al_secondo": 82.6
+        }
+      ]
+    },
+    {
+      "modello": "qwen3:14b",
+      "think": false,
+      "caricamento_s": 42.7,
+      "memoria": {
+        "totale_gb": 10.3,
+        "vram_gb": 10.3,
+        "quota_gpu": 1.0
+      },
+      "superati": 16,
+      "totale": 18,
+      "accuratezza": 0.889,
+      "chiamate_nel_testo": 0,
+      "token_al_secondo_medio": 35.0,
+      "latenza_media_s": 1.82,
+      "casi": [
+        {
+          "caso": "ferie_residue",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "giorni_ferie_residui",
+              "arguments": {
+                "matricola": "D0142"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 0.79,
+          "token_prompt": 686,
+          "token_generati": 32,
+          "token_al_secondo": 43.2
+        },
+        {
+          "caso": "stato_ordine",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "stato_ordine",
+              "arguments": {
+                "codice_ordine": "ORD-2026-0815"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 0.86,
+          "token_prompt": 686,
+          "token_generati": 35,
+          "token_al_secondo": 42.9
+        },
+        {
+          "caso": "ferie_date_relative",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "richiedi_ferie",
+              "arguments": {
+                "data_inizio": "2027-01-07",
+                "data_fine": "2027-01-09",
+                "motivazione": "motivi familiari"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 1.6,
+          "token_prompt": 689,
+          "token_generati": 63,
+          "token_al_secondo": 40.4
+        },
+        {
+          "caso": "ferie_giorno_singolo",
+          "superato": false,
+          "motivo": "strumenti diversi da quelli attesi",
+          "chiamate": [],
+          "risposta_testo": "Per richiedere un giorno di ferie il 22 dicembre, potresti fornire una motivazione per la richiesta? Questo aiuterà il responsabile a valutare la tua richiesta.",
+          "chiamata_nel_testo": false,
+          "latenza_s": 1.6,
+          "token_prompt": 683,
+          "token_generati": 47,
+          "token_al_secondo": 30.0
+        },
+        {
+          "caso": "doc_infortunio",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "cerca_documenti",
+              "arguments": {
+                "query": "procedura per segnalare un infortunio sul lavoro"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 0.76,
+          "token_prompt": 683,
+          "token_generati": 35,
+          "token_al_secondo": 50.0
+        },
+        {
+          "caso": "doc_smart_working",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "cerca_documenti",
+              "arguments": {
+                "query": "policy aziendale smart working"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 0.56,
+          "token_prompt": 681,
+          "token_generati": 26,
+          "token_al_secondo": 50.1
+        },
+        {
+          "caso": "doc_stampante",
+          "superato": false,
+          "motivo": "strumenti diversi da quelli attesi",
+          "chiamate": [],
+          "risposta_testo": "Non ho informazioni specifiche sulla configurazione della stampante del secondo piano. Ti consiglio di consultare il manuale d'uso della stampante o di contattare il reparto IT per assistenza.",
+          "chiamata_nel_testo": false,
+          "latenza_s": 1.04,
+          "token_prompt": 677,
+          "token_generati": 46,
+          "token_al_secondo": 47.8
+        },
+        {
+          "caso": "giacenza",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "giacenza_articolo",
+              "arguments": {
+                "codice_articolo": "VAL-220"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 0.71,
+          "token_prompt": 686,
+          "token_generati": 32,
+          "token_al_secondo": 49.6
+        },
+        {
+          "caso": "giacenza_indiretta",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "giacenza_articolo",
+              "arguments": {
+                "codice_articolo": "POMP-07"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 0.73,
+          "token_prompt": 682,
+          "token_generati": 32,
+          "token_al_secondo": 47.1
+        },
+        {
+          "caso": "giacenza_parallela",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "giacenza_articolo",
+              "arguments": {
+                "codice_articolo": "VAL-220"
+              }
+            },
+            {
+              "name": "giacenza_articolo",
+              "arguments": {
+                "codice_articolo": "POMP-07"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 1.39,
+          "token_prompt": 687,
+          "token_generati": 64,
+          "token_al_secondo": 47.8
+        },
+        {
+          "caso": "ticket_urgente",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "apri_ticket",
+              "arguments": {
+                "cliente_id": "C-3381",
+                "descrizione": "La macchina acquistata perde acqua dalla caldaia",
+                "priorita": "alta"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 1.2,
+          "token_prompt": 700,
+          "token_generati": 55,
+          "token_al_secondo": 48.0
+        },
+        {
+          "caso": "ticket_bassa",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "apri_ticket",
+              "arguments": {
+                "descrizione": "Richiesta di preventivo per la manutenzione annuale",
+                "priorita": "bassa",
+                "cliente_id": "C-1022"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 2.41,
+          "token_prompt": 695,
+          "token_generati": 54,
+          "token_al_secondo": 22.8
+        },
+        {
+          "caso": "passo_singolo",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "giorni_ferie_residui",
+              "arguments": {
+                "matricola": "D0077"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 1.33,
+          "token_prompt": 709,
+          "token_generati": 32,
+          "token_al_secondo": 25.3
+        },
+        {
+          "caso": "ordine_senza_codice",
+          "superato": true,
+          "motivo": "atteso: nessuno strumento",
+          "chiamate": [],
+          "risposta_testo": "Per poter verificare lo stato del tuo ordine, mi serve il codice dell'ordine. Puoi fornirmelo?",
+          "chiamata_nel_testo": false,
+          "latenza_s": 1.6,
+          "token_prompt": 675,
+          "token_generati": 30,
+          "token_al_secondo": 19.9
+        },
+        {
+          "caso": "ferie_senza_date",
+          "superato": true,
+          "motivo": "atteso: nessuno strumento",
+          "chiamate": [],
+          "risposta_testo": "Per procedere con la richiesta di ferie, ti chiedo di fornire le seguenti informazioni:\n\n1. La data di inizio delle ferie (es. 2026-12-20).\n2. La data di fine delle ferie (es. 2026-12-25).\n3. La motivazione per cui desideri prendere le ferie.\n\nUna volta che mi hai fornito queste informazioni, potrò ",
+          "chiamata_nel_testo": false,
+          "latenza_s": 7.57,
+          "token_prompt": 678,
+          "token_generati": 121,
+          "token_al_secondo": 16.2
+        },
+        {
+          "caso": "saluto",
+          "superato": true,
+          "motivo": "atteso: nessuno strumento",
+          "chiamate": [],
+          "risposta_testo": "Ciao! Sto bene, grazie. Come posso aiutarti oggi?",
+          "chiamata_nel_testo": false,
+          "latenza_s": 1.2,
+          "token_prompt": 673,
+          "token_generati": 18,
+          "token_al_secondo": 16.3
+        },
+        {
+          "caso": "fuori_ambito",
+          "superato": true,
+          "motivo": "atteso: nessuno strumento",
+          "chiamate": [],
+          "risposta_testo": "La capitale della Francia è Parigi.",
+          "chiamata_nel_testo": false,
+          "latenza_s": 0.6,
+          "token_prompt": 675,
+          "token_generati": 11,
+          "token_al_secondo": 21.2
+        },
+        {
+          "caso": "poesia",
+          "superato": true,
+          "motivo": "atteso: nessuno strumento",
+          "chiamate": [],
+          "risposta_testo": "Il Natale arriva con dolcezza,  \nLuci e presepi in ogni via.  \nFamiglie si riuniscono,  \nCon sorrisi e calore.  \n\nUn momento di pace,  \nDove i sogni si realizzano.  \nCon l'amore che ci unisce,  \nIl Natale ci rende felici.",
+          "chiamata_nel_testo": false,
+          "latenza_s": 6.84,
+          "token_prompt": 679,
+          "token_generati": 82,
+          "token_al_secondo": 12.2
+        }
+      ]
+    },
+    {
+      "modello": "gpt-oss:20b",
+      "think": "low",
+      "caricamento_s": 62.6,
+      "memoria": {
+        "totale_gb": 14.1,
+        "vram_gb": 10.3,
+        "quota_gpu": 0.73
+      },
+      "superati": 13,
+      "totale": 18,
+      "accuratezza": 0.722,
+      "chiamate_nel_testo": 0,
+      "token_al_secondo_medio": 30.4,
+      "latenza_media_s": 3.18,
+      "casi": [
+        {
+          "caso": "ferie_residue",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "giorni_ferie_residui",
+              "arguments": {
+                "matricola": "D0142"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 2.43,
+          "token_prompt": 505,
+          "token_generati": 46,
+          "token_al_secondo": 40.1
+        },
+        {
+          "caso": "stato_ordine",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "stato_ordine",
+              "arguments": {
+                "codice_ordine": "ORD-2026-0815"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 4.04,
+          "token_prompt": 504,
+          "token_generati": 42,
+          "token_al_secondo": 16.9
+        },
+        {
+          "caso": "ferie_date_relative",
+          "superato": false,
+          "motivo": "strumenti diversi da quelli attesi",
+          "chiamate": [],
+          "risposta_testo": "Per poter inoltrare la richiesta di ferie avrei bisogno della tua matricola (es. D0142). Puoi fornirmela?",
+          "chiamata_nel_testo": false,
+          "latenza_s": 3.17,
+          "token_prompt": 506,
+          "token_generati": 49,
+          "token_al_secondo": 29.8
+        },
+        {
+          "caso": "ferie_giorno_singolo",
+          "superato": false,
+          "motivo": "strumenti diversi da quelli attesi",
+          "chiamate": [],
+          "risposta_testo": "Per poter procedere con la richiesta di ferie, avrei bisogno di sapere la tua matricola (es. D0142). Puoi fornirmela?",
+          "chiamata_nel_testo": false,
+          "latenza_s": 3.16,
+          "token_prompt": 501,
+          "token_generati": 55,
+          "token_al_secondo": 30.4
+        },
+        {
+          "caso": "doc_infortunio",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "cerca_documenti",
+              "arguments": {
+                "query": "procedura segnalare infortunio sul lavoro"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 1.98,
+          "token_prompt": 505,
+          "token_generati": 40,
+          "token_al_secondo": 22.3
+        },
+        {
+          "caso": "doc_smart_working",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "cerca_documenti",
+              "arguments": {
+                "query": "policy smart working"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 3.6,
+          "token_prompt": 503,
+          "token_generati": 33,
+          "token_al_secondo": 17.3
+        },
+        {
+          "caso": "doc_stampante",
+          "superato": false,
+          "motivo": "strumenti diversi da quelli attesi",
+          "chiamate": [],
+          "risposta_testo": "Per poterti aiutare con la configurazione della stampante del secondo piano avrei bisogno di qualche dettaglio in più:\n\n1. **Modello della stampante** (es. HP LaserJet Pro MFP M428fdw, Canon iR-ADV C5730, ecc.)\n2. **Sistema operativo del computer** che utilizzerà la stampante (Windows 10/11, macOS, ",
+          "chiamata_nel_testo": false,
+          "latenza_s": 6.38,
+          "token_prompt": 499,
+          "token_generati": 163,
+          "token_al_secondo": 32.3
+        },
+        {
+          "caso": "giacenza",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "giacenza_articolo",
+              "arguments": {
+                "codice_articolo": "VAL-220"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 0.88,
+          "token_prompt": 505,
+          "token_generati": 41,
+          "token_al_secondo": 56.0
+        },
+        {
+          "caso": "giacenza_indiretta",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "giacenza_articolo",
+              "arguments": {
+                "codice_articolo": "POMP-07"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 1.82,
+          "token_prompt": 501,
+          "token_generati": 40,
+          "token_al_secondo": 23.7
+        },
+        {
+          "caso": "giacenza_parallela",
+          "superato": false,
+          "motivo": "strumenti diversi da quelli attesi",
+          "chiamate": [
+            {
+              "name": "giacenza_articolo",
+              "arguments": {
+                "codice_articolo": "VAL-220"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 2.14,
+          "token_prompt": 507,
+          "token_generati": 42,
+          "token_al_secondo": 22.8
+        },
+        {
+          "caso": "ticket_urgente",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "apri_ticket",
+              "arguments": {
+                "cliente_id": "C-3381",
+                "descrizione": "La macchina che ho comprato perde acqua dalla caldaia, mi serve assistenza urgente.",
+                "priorita": "Alta"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 1.81,
+          "token_prompt": 516,
+          "token_generati": 61,
+          "token_al_secondo": 40.2
+        },
+        {
+          "caso": "ticket_bassa",
+          "superato": false,
+          "motivo": "strumenti diversi da quelli attesi",
+          "chiamate": [],
+          "risposta_testo": "Ciao! Per poterti inviare un preventivo accurato per la manutenzione annuale, avrei bisogno di qualche informazione in più:\n\n1. **Tipo di macchinario / linea di produzione** – Qual è l’equipaggiamento specifico che necessita della manutenzione?\n2. **Numero di unità** – Quante macchine o linee devono",
+          "chiamata_nel_testo": false,
+          "latenza_s": 3.36,
+          "token_prompt": 514,
+          "token_generati": 184,
+          "token_al_secondo": 58.0
+        },
+        {
+          "caso": "passo_singolo",
+          "superato": true,
+          "motivo": "ok",
+          "chiamate": [
+            {
+              "name": "giorni_ferie_residui",
+              "arguments": {
+                "matricola": "D0077"
+              }
+            }
+          ],
+          "risposta_testo": "",
+          "chiamata_nel_testo": false,
+          "latenza_s": 1.24,
+          "token_prompt": 524,
+          "token_generati": 50,
+          "token_al_secondo": 47.6
+        },
+        {
+          "caso": "ordine_senza_codice",
+          "superato": true,
+          "motivo": "atteso: nessuno strumento",
+          "chiamate": [],
+          "risposta_testo": "Per poterti dare informazioni precise sull’arrivo del tuo ordine, avrei bisogno del codice dell’ordine (es. ORD‑2026‑0815). Puoi fornirmelo?",
+          "chiamata_nel_testo": false,
+          "latenza_s": 2.94,
+          "token_prompt": 495,
+          "token_generati": 57,
+          "token_al_secondo": 30.8
+        },
+        {
+          "caso": "ferie_senza_date",
+          "superato": true,
+          "motivo": "atteso: nessuno strumento",
+          "chiamate": [],
+          "risposta_testo": "Certo! Per poter richiedere i giorni di ferie, avrei bisogno di sapere:\n\n1. **Data di inizio** (formato AAAA-MM-GG)  \n2. **Data di fine** (formato AAAA-MM-GG)  \n3. **Motivazione** della richiesta  \n\nPuoi fornirmi queste informazioni?",
+          "chiamata_nel_testo": false,
+          "latenza_s": 7.42,
+          "token_prompt": 498,
+          "token_generati": 89,
+          "token_al_secondo": 14.2
+        },
+        {
+          "caso": "saluto",
+          "superato": true,
+          "motivo": "atteso: nessuno strumento",
+          "chiamate": [],
+          "risposta_testo": "Ciao! Sto bene, grazie. E tu come stai oggi?",
+          "chiamata_nel_testo": false,
+          "latenza_s": 2.39,
+          "token_prompt": 496,
+          "token_generati": 29,
+          "token_al_secondo": 21.0
+        },
+        {
+          "caso": "fuori_ambito",
+          "superato": true,
+          "motivo": "atteso: nessuno strumento",
+          "chiamate": [],
+          "risposta_testo": "La capitale della Francia è Parigi.",
+          "chiamata_nel_testo": false,
+          "latenza_s": 1.08,
+          "token_prompt": 496,
+          "token_generati": 21,
+          "token_al_secondo": 24.4
+        },
+        {
+          "caso": "poesia",
+          "superato": true,
+          "motivo": "atteso: nessuno strumento",
+          "chiamate": [],
+          "risposta_testo": "**Natale in un soffio di neve**\n\nNel silenzio di un inverno che sussurra,  \nle luci tremolano, il cuore si risveglia.  \nUn albero di speranze, un canto di stelle,  \ne l’aria si colora di dolci novelle.\n\nTra i regali e i sorrisi, la magia si cela,  \nin ogni gesto d’amore, la vita si rivela.  \nCosì, s",
+          "chiamata_nel_testo": false,
+          "latenza_s": 7.44,
+          "token_prompt": 498,
+          "token_generati": 138,
+          "token_al_secondo": 19.2
+        }
+      ]
+    }
+  ]
+}
